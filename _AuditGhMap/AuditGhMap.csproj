@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>AuditGhMap</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\L2.Convert.Map\L2.Convert.Map.csproj" />
+    <ProjectReference Include="..\L2.UnrealPackageReader\L2.UnrealPackageReader.csproj" />
+  </ItemGroup>
+</Project>

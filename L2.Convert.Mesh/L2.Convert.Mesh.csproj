@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <AssemblyName>L2.Convert.Mesh</AssemblyName>
+    <RootNamespace>L2.Convert.Mesh</RootNamespace>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Project references to core libraries in the asset pipeline -->
+    <ProjectReference Include="..\L2.Core\L2.Core.csproj" />
+    <ProjectReference Include="..\L2.UnrealPackageReader\L2.UnrealPackageReader.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Use a nuget version available on nuget.org to ensure restore succeeds on typical dev machines -->
+    <PackageReference Include="System.Numerics.Vectors" Version="4.6.1" />
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.1.11" />
+  </ItemGroup>
+
+</Project>

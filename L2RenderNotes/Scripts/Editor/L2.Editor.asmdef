@@ -1,0 +1,14 @@
+{
+  "name": "L2.Editor",
+  "references": ["L2.Core", "L2.Rendering", "L2.Gameplay"],
+  "optionalUnityReferences": [],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

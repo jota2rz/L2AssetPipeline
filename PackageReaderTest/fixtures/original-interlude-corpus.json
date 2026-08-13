@@ -1,0 +1,20 @@
+{
+  "name": "original_interlude_client",
+  "extensions": [
+    ".u",
+    ".uax",
+    ".ukx",
+    ".unr",
+    ".usx",
+    ".utx"
+  ],
+  "expectedTotal": 881,
+  "expectedCounts": {
+    ".u": 25,
+    ".uax": 27,
+    ".ukx": 19,
+    ".unr": 163,
+    ".usx": 212,
+    ".utx": 435
+  }
+}

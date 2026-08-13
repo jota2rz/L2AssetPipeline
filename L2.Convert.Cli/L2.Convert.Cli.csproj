@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>L2.Convert.Cli</AssemblyName>
+    <RootNamespace>L2.Convert.Cli</RootNamespace>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\L2.Core\L2.Core.csproj" />
+    <ProjectReference Include="..\L2.UnrealPackageReader\L2.UnrealPackageReader.csproj" />
+    <ProjectReference Include="..\L2.Convert.Texture\L2.Convert.Texture.csproj" />
+    <ProjectReference Include="..\L2.Convert.Mesh\L2.Convert.Mesh.csproj" />
+    <ProjectReference Include="..\L2.Convert.Audio\L2.Convert.Audio.csproj" />
+    <ProjectReference Include="..\L2.Convert.Dat\L2.Convert.Dat.csproj" />
+    <ProjectReference Include="..\L2.Convert.Env\L2.Convert.Env.csproj" />
+    <ProjectReference Include="..\L2.Convert.Map\L2.Convert.Map.csproj" />
+  </ItemGroup>
+</Project>

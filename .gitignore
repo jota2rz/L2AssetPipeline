@@ -1,0 +1,60 @@
+# Build
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userprefs
+.vs/
+.idea/
+*.DotSettings.user
+
+# Logs / generated reports
+*.log
+notify.log
+audit-gh-*-report.json
+_map_regen_all.log
+
+# Local conversion output — never commit game assets
+artifacts/
+**/artifacts/
+Art/
+Audio/
+*.utx
+*.usx
+*.ukx
+*.uax
+*.unr
+*.u
+*.ut2
+*.ukd
+# Game table files only — do not ignore the L2.Convert.Dat project folder (Windows is case-insensitive).
+*.dat
+!L2.Convert.Dat/
+!L2.Convert.Dat/**
+L2.Convert.Dat/bin/
+L2.Convert.Dat/obj/
+*.int
+*.ini
+*.uasset
+*.glb
+*.gltf
+*.png
+*.tga
+*.dds
+*.wav
+*.ogg
+
+# One-off local dumps (absolute paths, not research)
+scratch/
+_scratch/
+_tmp_sky_audit/
+tools/
+*.csx
+tmp_*.cs
+_tmp_*.py
+_tmp_*.cs
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

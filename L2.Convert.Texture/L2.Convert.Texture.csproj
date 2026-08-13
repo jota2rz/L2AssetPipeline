@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>L2.Convert.Texture</AssemblyName>
+    <RootNamespace>L2.Convert.Texture</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\L2.Core\L2.Core.csproj" />
+    <ProjectReference Include="..\L2.UnrealPackageReader\L2.UnrealPackageReader.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Pfim" Version="0.11.2" />
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.1.11" />
+  </ItemGroup>
+</Project>
